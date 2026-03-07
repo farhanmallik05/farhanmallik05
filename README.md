@@ -1,5 +1,87 @@
-# 💫 About Me:
-Hi, I'm Farhan Mallick 👋<br>I’m a Computer Science student and technology enthusiast who enjoys building things that combine software, design, and practical problem solving. My interests lie at the intersection of programming, UI/UX design, automation, and digital product creation.<br>I like exploring new tools and technologies, experimenting with ideas, and turning them into functional projects. My goal is to create solutions that are useful, efficient, and thoughtfully designed.<br>What I'm currently working on<br>Learning and building projects with modern programming frameworks<br>Improving my skills in UI/UX design and interface systems<br>Exploring automation, digital products, and web development<br>Developing personal projects and open-source contributions<br>Tools & Technologies<br>Languages: Java, Python, JavaScript (learning)<br>Development: VS Code, Git, GitHub<br>Design: Figma, Canva<br>Creative Tools: DaVinci Resolve<br>Interests: Web development, UI/UX, automation, digital products<br>Areas I enjoy exploring<br>Software engineering<<br>Interface and product design<br>Developer tools and productivity systems<br>Open-source collaboration<br><Technology that improves everyday workflows<br>Philosophy<br>I believe in continuous learning, curiosity, and building useful things. Technology evolves quickly, and staying adaptable while focusing on fundamentals is key.
+<h1 align="center">Hi 👋, I'm Farhan Mallick</h1>
+<h3 align="center">Computer Science Student • Builder • UI/UX Explorer • Tech Enthusiast</h3>
+
+<p align="center">
+I enjoy building things where <b>technology, design, and practical problem solving meet</b>.  
+My interests lie at the intersection of <b>software development, UI/UX design, automation, and digital product creation</b>.
+</p>
+
+---
+
+## 💫 About Me
+
+I’m a **Computer Science student and technology enthusiast** who enjoys experimenting with new tools, exploring ideas, and turning them into **functional digital projects**.
+
+My focus is on building solutions that are:
+
+- ⚡ Practical  
+- 🎯 Efficient  
+- 🎨 Thoughtfully designed  
+
+I like working on projects that combine **programming, interface design, and workflow optimization**.
+
+Technology evolves quickly, and I enjoy **learning continuously, adapting, and building useful things along the way.**
+
+---
+
+## 🚀 What I'm Currently Working On
+
+- 🧠 Learning modern **programming frameworks and development practices**
+- 🎨 Improving **UI/UX design and interface systems**
+- ⚙️ Exploring **automation and digital product creation**
+- 🌐 Building **web development projects**
+- 🤝 Contributing to **open-source projects**
+
+---
+
+## 🧰 Tools & Technologies
+
+### 💻 Programming
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-learning-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+### 🛠 Development
+
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-121013?style=for-the-badge&logo=github&logoColor=white)
+
+### 🎨 Design
+
+![Figma](https://img.shields.io/badge/Figma-0AC97F?style=for-the-badge&logo=figma&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
+
+### 🎬 Creative Tools
+
+![DaVinci Resolve](https://img.shields.io/badge/DaVinci%20Resolve-000000?style=for-the-badge&logo=davinciresolve&logoColor=white)
+
+---
+
+## 🔍 Areas I Enjoy Exploring
+
+- Software Engineering  
+- Interface & Product Design  
+- Web Development  
+- Automation Systems  
+- Developer Tools  
+- Productivity Workflows  
+- Open Source Collaboration  
+
+---
+
+## 🧠 Philosophy
+
+> **Build useful things. Stay curious. Keep learning.**
+
+Technology moves fast. The best approach is to stay adaptable, focus on fundamentals, and keep experimenting with new ideas.
+
+---
+
+<p align="center">
+✨ Always learning • Always building • Always improving
+</p>
 
 
 ## 🌐 Socials:
