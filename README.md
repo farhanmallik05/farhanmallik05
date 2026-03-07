@@ -95,7 +95,7 @@ Technology moves fast. The best approach is to stay adaptable, focus on fundamen
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=farhanmallik05&theme=gotham&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
 
-##Holopins
+## Holopins
 [![An image of @farhanmallik05's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/farhanmallik05)](https://holopin.io/@farhanmallik05)
 
 ## 🏆 GitHub Trophies
