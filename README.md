@@ -16,10 +16,10 @@
 ## 👨‍💻 At a glance
 
 - 🎓 B.Tech CS/IT, class of 2028, at KCC Institute of Technology and Management, Greater Noida, India
-- 🏆 2× hackathon finalist: Paranox Hackathon and Buildathon 1.0
+- 🏆 2× hackathon winner and 12x hackathon finalist: Paranox Hackathon and Buildathon 1.0
 - 🌍 Campus Lead, Open Source Connect Global 2026
 - 💼 Front-End AI Engineering intern at FlyRank AI; virtual AI intern at Pinnacle Labs (Jun–Jul 2026)
-- 🧭 Spec-first: I write the PRD and TRD, then work with 4–5 AI agents in parallel to build against them
+- 🧭 Spec-doc-first: I write the PRD and TRD, then work with 4–5 AI agents in parallel to build against them
 - ⚡ Low-code (n8n) where it's faster, full-stack (TypeScript, Python, Rust) where it matters
 
 ## 🚀 Featured projects
